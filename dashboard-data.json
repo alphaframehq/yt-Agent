@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-29T04:30:25.265546+00:00",
+  "generated_at_utc": "2026-11-29T05:32:41.005565+00:00",
   "spreadsheet_id": "1RNsITrO_XVqVeY7zTedUbsSWJQVrL7yUSvUPm8-cUUw",
   "tabs": {
     "yt_videos": {
@@ -54,7 +54,7 @@
       "rows": []
     },
     "yt_pipeline_runs": {
-      "count": 23,
+      "count": 24,
       "rows": [
         {
           "run_id": "run_850f5966",
@@ -436,6 +436,25 @@
             "shorts_video_ids": [],
             "cross_linked": false
           }
+        },
+        {
+          "run_id": "run_ffc02d37",
+          "started_at": "1795929899",
+          "ttl": "1803705899",
+          "extra_json": {
+            "kind": "daily_run",
+            "topic": "AI Agents Kaise Kaam Karte Hain? Tools, Memory, Planning Loop",
+            "pillar": "ai_everything",
+            "long_status": "failed",
+            "long_video_id": null,
+            "shorts_overall": "partial",
+            "shorts_uploaded": 2,
+            "shorts_video_ids": [
+              "lN-5fJu1vUk",
+              "kekOHZYv9vo"
+            ],
+            "cross_linked": false
+          }
         }
       ]
     },
@@ -448,7 +467,7 @@
       "rows": []
     },
     "yt_topics_queue": {
-      "count": 65,
+      "count": 66,
       "rows": [
         {
           "topic_id": "top_093c6fb1",
@@ -638,7 +657,7 @@
           "topic_id": "top_c8358fa8",
           "topic": "AI Agents Kaise Kaam Karte Hain? Tools, Memory, Planning Loop",
           "pillar": "ai_everything",
-          "status": "pending",
+          "status": "running",
           "priority": "9",
           "added_at": "1795697836"
         },
@@ -654,7 +673,7 @@
           "topic_id": "top_ee18727e",
           "topic": "Hallucination Kyu Hoti Hai? AI Jhooth Kyu Bolta Hai",
           "pillar": "ai_everything",
-          "status": "pending",
+          "status": "running",
           "priority": "9",
           "added_at": "1795697836"
         },
@@ -969,6 +988,14 @@
           "status": "pending",
           "priority": "2",
           "added_at": "1795841873"
+        },
+        {
+          "topic_id": "top_1f441e16",
+          "topic": "AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds — bare-metal Qwen3 setup is 28,000 times smaller than",
+          "pillar": "ai_everything",
+          "status": "pending",
+          "priority": "2",
+          "added_at": "1795929913"
         }
       ]
     },
@@ -977,7 +1004,7 @@
       "rows": []
     },
     "yt_trends": {
-      "count": 11,
+      "count": 14,
       "rows": [
         {
           "topic_hash": "3ed233e0751d73ae1bed4fea18f16b0f",
@@ -1179,11 +1206,63 @@
             "techmeme"
           ],
           "fetched_at": "1795841872"
+        },
+        {
+          "topic_hash": "4f77c558b00215277b66c791c8035861",
+          "topic": "AI Agents Kaise Kaam Karte Hain? Tools, Memory, Planning Loop",
+          "pillar": "ai_everything",
+          "angles_json": [
+            "Trending now: GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims — what it means for AI Agents Kaise Kaam Karte Hain? Tools, Memory, Planning Loop",
+            "Trending now: Does Task Framing Change How Claude Code Works? A Preliminary Study — what it means for AI Agents Kaise Kaam Karte Hain? Tools, Memory, Planning Loop",
+            "Trending now: Physics Breakthrough Simulator — what it means for AI Agents Kaise Kaam Karte Hain? Tools, Memory, Planning Loop",
+            "Trending now: India's free e-government platform DIGIT, serving up to 2B people in 10 countries, has a critical SQL injection bug; over 1,000 live deployments must patch (Simon Sharwood/The Register) — what it means for AI Agents Kaise Kaam Karte Hain? Tools, Memory, Planning Loop",
+            "Trending now: Frontier LLMs' code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive (Simon Willison/Simon Willison's Weblog) — what it means for AI Agents Kaise Kaam Karte Hain? Tools, Memory, Planning Loop"
+          ],
+          "sources_json": [
+            "hacker_news",
+            "techmeme"
+          ],
+          "fetched_at": "1795928597"
+        },
+        {
+          "topic_hash": "600390dbd469d666d734c8ed48150632",
+          "topic": "AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds — bare-metal Qwen3 setup is 28,000 times smaller than",
+          "pillar": "ai_everything",
+          "angles_json": [
+            "Trending now: AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds — bare-metal Qwen3 setup is 28,000 times smaller than standard model, runs up to 54% faster than llama.cpp - Tom's Hardware — what it means for AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds — bare-metal Qwen3 setup is 28,000 times smaller than",
+            "Trending now: A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It - The New York Times — what it means for AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds — bare-metal Qwen3 setup is 28,000 times smaller than",
+            "Trending now: Anthropic says Claude doesn't silently sabotage work and that some user reports reflect \"overcaution\", where Claude clings to self-imposed rules on long tasks (Edwin/@edwinarbus) — what it means for AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds — bare-metal Qwen3 setup is 28,000 times smaller than",
+            "Trending now: OpenAI's Sam Altman says human-level AI is coming but will change world much less than we think — what it means for AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds — bare-metal Qwen3 setup is 28,000 times smaller than",
+            "Trending now: AI is being taught how to do your job. Will artificial intelligence replace us, or just change the way we work? — what it means for AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds — bare-metal Qwen3 setup is 28,000 times smaller than"
+          ],
+          "sources_json": [
+            "bing_news",
+            "google_news",
+            "techmeme"
+          ],
+          "fetched_at": "1795929910"
+        },
+        {
+          "topic_hash": "ee7e7d5316311a40337ad12f586ceca0",
+          "topic": "Hallucination Kyu Hoti Hai? AI Jhooth Kyu Bolta Hai",
+          "pillar": "ai_everything",
+          "angles_json": [
+            "Trending now: GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims — what it means for Hallucination Kyu Hoti Hai? AI Jhooth Kyu Bolta Hai",
+            "Trending now: Does Task Framing Change How Claude Code Works? A Preliminary Study — what it means for Hallucination Kyu Hoti Hai? AI Jhooth Kyu Bolta Hai",
+            "Trending now: Physics Breakthrough Simulator — what it means for Hallucination Kyu Hoti Hai? AI Jhooth Kyu Bolta Hai",
+            "Trending now: India's free e-government platform DIGIT, serving up to 2B people in 10 countries, has a critical SQL injection bug; over 1,000 live deployments must patch (Simon Sharwood/The Register) — what it means for Hallucination Kyu Hoti Hai? AI Jhooth Kyu Bolta Hai",
+            "Trending now: Frontier LLMs' code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive (Simon Willison/Simon Willison's Weblog) — what it means for Hallucination Kyu Hoti Hai? AI Jhooth Kyu Bolta Hai"
+          ],
+          "sources_json": [
+            "hacker_news",
+            "techmeme"
+          ],
+          "fetched_at": "1795929921"
         }
       ]
     },
     "yt_shorts": {
-      "count": 9,
+      "count": 11,
       "rows": [
         {
           "short_id": "short_63e5a853",
@@ -1526,6 +1605,82 @@
             "short_index": 0,
             "format": "short"
           }
+        },
+        {
+          "short_id": "short_6ab33654",
+          "parent_topic": "AI Agents Kaise Kaam Karte Hain? Tools, Memory, Planning Loop",
+          "topic": "Malicious GGUF models hosted on Hugging Face successfully compromised twenty-four hundred",
+          "yt_video_id": "lN-5fJu1vUk",
+          "yt_url": "https://youtu.be/lN-5fJu1vUk",
+          "title": "Malicious GGUF models hosted on Hugging Face successfully compromised twenty-four hundred",
+          "status": "pending_approval",
+          "created_at": "1795929896",
+          "published_at": null,
+          "cost_usd": "0",
+          "extra_json": {
+            "description_preview": "DISCLAIMER: This video is for informational, educational, and software engineering analysis purposes only. Nothing stated here constitutes financial, investment, legal, or tax advice. We do not endors",
+            "description": "DISCLAIMER: This video is for informational, educational, and software engineering analysis purposes only. Nothing stated here constitutes financial, investment, legal, or tax advice. We do not endorse buying or selling any security.\n\nMalicious GGUF models hosted on Hugging Face successfully compromised twenty-four hundred victims, proving that local tool execution carries severe systemic risks. When building autonomous systems using tools, memory, and a planning loop, unauthorized weights can execute arbitrary system commands during inference. If your agent framework lacks sandboxing, compromised local checkpoints bypass traditional safety filters completely. Full architectural breakdown hamari long video mein hai, link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\n\nFull narration: Malicious GGUF models hosted on Hugging Face successfully compromised twenty-four hundred victims, proving that local tool execution carries severe systemic risks. When building autonomous systems using tools, memory, and a planning loop, unauthorized weights can execute arbitrary system commands during inference. If your agent framework lacks sandboxing, compromised local checkpoints bypass traditional safety filters completely. Full architectural breakdown hamari long video mein hai, link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\n\nFull narration: Malicious GGUF models hosted on Hugging Face successfully compromised twenty-four hundred victims, proving that local tool execution carries severe systemic risks. When building autonomous systems using tools, memory, and a planning loop, unauthorized weights can execute arbitrary system commands during inference. If your agent framework lacks sandboxing, compromised local checkpoints bypass traditional safety filters completely. Full architectural breakdown hamari long video mein hai, link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\n\nFull narration: Malicious GGUF models hosted on Hugging Face successfully compromised twenty-four hundred victims, proving that local tool execution carries severe systemic risks. When building autonomous systems using tools, memory, and a planning loop, unauthorized weights can execute arbitrary system commands during inference. If your agent framework lacks sandboxing, compromised local checkpoints bypass traditional safety filters completely. Full architectural breakdown hamari long video mein hai, link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\n\nWatch next:\n• ChatGPT Wallet: Ab AI Agent Aapke Paise Kharch Karega — https://youtu.be/W0khre5Fxsw\n\nSources / References:\n• GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims — Hacker News — https://malspark.com/blog/malicious-gguf-models-hugging-face/\n• Does Task Framing Change How Claude Code Works? A Preliminary Study — Hacker News — https://xinyadu.github.io/blog/claude-code-sabotage.html\n• Physics Breakthrough Simulator — Hacker News — https://pages.ethanmdavidson.com/ai-physics-breakthrough\n• India's free e-government platform DIGIT, serving up to 2B people in 10 countries, has a critical SQL injection bug; over 1,000 live deployments must patch (Simon Sharwood/The Register) — TechMeme — https://www.techmeme.com/261128/p13#a261128p13\n• Frontier LLMs' code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive (Simon Willison/Simon Willison's Weblog) — TechMeme — https://www.techmeme.com/261128/p11#a261128p11\n• Trend signals: hacker_news, techmeme",
+            "tags": [
+              "AI Agents Kaise Kaam",
+              "AI",
+              "artificial intelligence",
+              "technology",
+              "future",
+              "explained",
+              "shorts",
+              "tech news",
+              "innovation",
+              "machine learning",
+              "digital future",
+              "tech explained",
+              "AI news",
+              "how it works",
+              "TubePilot AI"
+            ],
+            "thumbnail_url": null,
+            "script_json": "{\"pillar\":\"ai_everything\",\"scenes\":[{\"id\":1,\"section\":\"hook\",\"narration\":\"Malicious GGUF models hosted on Hugging Face successfully compromised twenty-four hundred victims, proving that local tool execution carries severe systemic risks.\",\"visual_prompt\":\"Malicious GGUF models hosted on Hugging Face successfully compromised twenty-four hundred victims, proving that local tool execution carries severe systemic risks.\",\"visual_type\":\"diagram\",\"chart_type\":null,\"duration_sec\":11,\"citations\":[]},{\"id\":2,\"section\":\"what_changed\",\"narration\":\"When building autonomous systems using tools, memory, and a planning loop, unauthorized weights can execute arbitrary system commands during inference. If your agent framework lacks sandboxing, compromised local checkpoints bypass traditional safety filters completely.\",\"visual_prompt\":\"When building autonomous systems using tools, memory, and a planning loop, unauthorized weights can execute arbitrary system commands during inference. If your agent framework lacks sandboxing, compro\",\"visual_type\":\"diagram\",\"chart_type\":null,\"duration_sec\":16,\"citations\":[]},{\"id\":3,\"section\":\"cta\",\"narration\":\"Full architectural breakdown hamari long video mein hai, link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\",\"visual_prompt\":\"Full architectural breakdown hamari long video mein hai, link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our\",\"visual_type\":\"diagram\",\"chart_type\":null,\"duration_sec\":14,\"citations\":[]}],\"seo\":{\"title\":\"Malicious GGUF models hosted on Hugging Face successfully compromised twenty-four hundred\",\"description\":\"DISCLAIMER: This video is for informational, educational, and software engineering analysis purposes only. Nothing stated here constitutes financial, investment, legal, or tax advice. We do not endorse buying or selling any security.\\n\\nMalicious GGUF models hosted on Hugging Face successfully compromised twenty-four hundred victims, proving that local tool execution carries severe systemic risks. When building autonomous systems using tools, memory, and a planning loop, unauthorized weights can execute arbitrary system commands during inference. If your agent framework lacks sandboxing, compromised local checkpoints bypass traditional safety filters completely. Full architectural breakdown hamari long video mein hai, link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\\n\\nFull narration: Malicious GGUF models hosted on Hugging Face successfully compromised twenty-four hundred victims, proving that local tool execution carries severe systemic risks. When building autonomous systems using tools, memory, and a planning loop, unauthorized weights can execute arbitrary system commands during inference. If your agent framework lacks sandboxing, compromised local checkpoints bypass traditional safety filters completely. Full architectural breakdown hamari long video mein hai, link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\\n\\nFull narration: Malicious GGUF models hosted on Hugging Face successfully compromised twenty-four hundred victims, proving that local tool execution carries severe systemic risks. When building autonomous systems using tools, memory, and a planning loop, unauthorized weights can execute arbitrary system commands during inference. If your agent framework lacks sandboxing, compromised local checkpoints bypass traditional safety filters completely. Full architectural breakdown hamari long video mein hai, link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\\n\\nFull narration: Malicious GGUF models hosted on Hugging Face successfully compromised twenty-four hundred victims, proving that local tool execution carries severe systemic risks. When building autonomous systems using tools, memory, and a planning loop, unauthorized weights can execute arbitrary system commands during inference. If your agent framework lacks sandboxing, compromised local checkpoints bypass traditional safety filters completely. Full architectural breakdown hamari long video mein hai, link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\",\"tags\":[\"AI Agents Kaise Kaam\",\"AI\",\"artificial intelligence\",\"technology\",\"future\",\"explained\",\"shorts\",\"tech news\",\"innovation\",\"machine learning\",\"digital future\",\"tech explained\",\"AI news\",\"how it works\",\"TubePilot AI\"],\"chapters\":[]},\"meta\":{\"word_count\":86,\"estimated_duration_sec\":34},\"aspect_ratio\":\"9:16\"}",
+            "duration_sec": 39.866667,
+            "short_index": 0,
+            "format": "short"
+          }
+        },
+        {
+          "short_id": "short_e07a3943",
+          "parent_topic": "AI Agents Kaise Kaam Karte Hain? Tools, Memory, Planning Loop",
+          "topic": "India's free e-government platform DIGIT, serving up to two billion people across ten countries,",
+          "yt_video_id": "kekOHZYv9vo",
+          "yt_url": "https://youtu.be/kekOHZYv9vo",
+          "title": "India's free e-government platform DIGIT, serving up to two billion people across ten countries,",
+          "status": "pending_approval",
+          "created_at": "1795929898",
+          "published_at": null,
+          "cost_usd": "0",
+          "extra_json": {
+            "description_preview": "DISCLAIMER: This video is for informational, educational, and software engineering analysis purposes only. Nothing stated here constitutes financial, investment, legal, or tax advice. We do not endors",
+            "description": "DISCLAIMER: This video is for informational, educational, and software engineering analysis purposes only. Nothing stated here constitutes financial, investment, legal, or tax advice. We do not endorse buying or selling any security.\n\nIndia's free e-government platform DIGIT, serving up to two billion people across ten countries, contained a critical SQL injection bug affecting over one thousand live deployments. This massive public infrastructure failure highlights why enterprise AI agents must rigorously validate every database interaction within their planning loop. When agents automate multi-step database queries, unsecured SQL string interpolation creates catastrophic data leaks across production networks. Full architectural breakdown hamari long video mein hai, link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\n\nFull narration: India's free e-government platform DIGIT, serving up to two billion people across ten countries, contained a critical SQL injection bug affecting over one thousand live deployments. This massive public infrastructure failure highlights why enterprise AI agents must rigorously validate every database interaction within their planning loop. When agents automate multi-step database queries, unsecured SQL string interpolation creates catastrophic data leaks across production networks. Full architectural breakdown hamari long video mein hai, link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\n\nFull narration: India's free e-government platform DIGIT, serving up to two billion people across ten countries, contained a critical SQL injection bug affecting over one thousand live deployments. This massive public infrastructure failure highlights why enterprise AI agents must rigorously validate every database interaction within their planning loop. When agents automate multi-step database queries, unsecured SQL string interpolation creates catastrophic data leaks across production networks. Full architectural breakdown hamari long video mein hai, link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\n\nWatch next:\n• ChatGPT Wallet: Ab AI Agent Aapke Paise Kharch Karega — https://youtu.be/W0khre5Fxsw\n\nSources / References:\n• GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims — Hacker News — https://malspark.com/blog/malicious-gguf-models-hugging-face/\n• Does Task Framing Change How Claude Code Works? A Preliminary Study — Hacker News — https://xinyadu.github.io/blog/claude-code-sabotage.html\n• Physics Breakthrough Simulator — Hacker News — https://pages.ethanmdavidson.com/ai-physics-breakthrough\n• India's free e-government platform DIGIT, serving up to 2B people in 10 countries, has a critical SQL injection bug; over 1,000 live deployments must patch (Simon Sharwood/The Register) — TechMeme — https://www.techmeme.com/261128/p13#a261128p13\n• Frontier LLMs' code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive (Simon Willison/Simon Willison's Weblog) — TechMeme — https://www.techmeme.com/261128/p11#a261128p11\n• Trend signals: hacker_news, techmeme",
+            "tags": [
+              "AI Agents Kaise Kaam",
+              "AI",
+              "artificial intelligence",
+              "technology",
+              "future",
+              "explained",
+              "shorts",
+              "tech news",
+              "innovation",
+              "machine learning",
+              "digital future",
+              "tech explained",
+              "AI news",
+              "how it works",
+              "TubePilot AI"
+            ],
+            "thumbnail_url": null,
+            "script_json": "{\"pillar\":\"ai_everything\",\"scenes\":[{\"id\":1,\"section\":\"hook\",\"narration\":\"India's free e-government platform DIGIT, serving up to two billion people across ten countries, contained a critical SQL injection bug affecting over one thousand live deployments.\",\"visual_prompt\":\"India's free e-government platform DIGIT, serving up to two billion people across ten countries, contained a critical SQL injection bug affecting over one thousand live deployments.\",\"visual_type\":\"diagram\",\"chart_type\":null,\"duration_sec\":12,\"citations\":[]},{\"id\":2,\"section\":\"what_changed\",\"narration\":\"This massive public infrastructure failure highlights why enterprise AI agents must rigorously validate every database interaction within their planning loop. When agents automate multi-step database queries, unsecured SQL string interpolation creates catastrophic data leaks across production networks.\",\"visual_prompt\":\"This massive public infrastructure failure highlights why enterprise AI agents must rigorously validate every database interaction within their planning loop. When agents automate multi-step database \",\"visual_type\":\"diagram\",\"chart_type\":null,\"duration_sec\":20,\"citations\":[]},{\"id\":3,\"section\":\"cta\",\"narration\":\"Full architectural breakdown hamari long video mein hai, link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\",\"visual_prompt\":\"Full architectural breakdown hamari long video mein hai, link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our\",\"visual_type\":\"diagram\",\"chart_type\":null,\"duration_sec\":13,\"citations\":[]}],\"seo\":{\"title\":\"India's free e-government platform DIGIT, serving up to two billion people across ten countries,\",\"description\":\"DISCLAIMER: This video is for informational, educational, and software engineering analysis purposes only. Nothing stated here constitutes financial, investment, legal, or tax advice. We do not endorse buying or selling any security.\\n\\nIndia's free e-government platform DIGIT, serving up to two billion people across ten countries, contained a critical SQL injection bug affecting over one thousand live deployments. This massive public infrastructure failure highlights why enterprise AI agents must rigorously validate every database interaction within their planning loop. When agents automate multi-step database queries, unsecured SQL string interpolation creates catastrophic data leaks across production networks. Full architectural breakdown hamari long video mein hai, link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\\n\\nFull narration: India's free e-government platform DIGIT, serving up to two billion people across ten countries, contained a critical SQL injection bug affecting over one thousand live deployments. This massive public infrastructure failure highlights why enterprise AI agents must rigorously validate every database interaction within their planning loop. When agents automate multi-step database queries, unsecured SQL string interpolation creates catastrophic data leaks across production networks. Full architectural breakdown hamari long video mein hai, link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\\n\\nFull narration: India's free e-government platform DIGIT, serving up to two billion people across ten countries, contained a critical SQL injection bug affecting over one thousand live deployments. This massive public infrastructure failure highlights why enterprise AI agents must rigorously validate every database interaction within their planning loop. When agents automate multi-step database queries, unsecured SQL string interpolation creates catastrophic data leaks across production networks. Full architectural breakdown hamari long video mein hai, link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\",\"tags\":[\"AI Agents Kaise Kaam\",\"AI\",\"artificial intelligence\",\"technology\",\"future\",\"explained\",\"shorts\",\"tech news\",\"innovation\",\"machine learning\",\"digital future\",\"tech explained\",\"AI news\",\"how it works\",\"TubePilot AI\"],\"chapters\":[]},\"meta\":{\"word_count\":94,\"estimated_duration_sec\":37},\"aspect_ratio\":\"9:16\"}",
+            "duration_sec": 43.2,
+            "short_index": 1,
+            "format": "short"
+          }
         }
       ]
     }
@@ -1535,14 +1690,14 @@
     "videos_by_status": {
       "pending_approval": 1
     },
-    "queue_total": 65,
+    "queue_total": 66,
     "queue_by_status": {
-      "running": 11,
-      "pending": 54
+      "running": 13,
+      "pending": 53
     },
     "pending_requests": 0,
     "requests_total": 0,
-    "pipeline_runs_total": 23,
+    "pipeline_runs_total": 24,
     "config_keys": [],
     "active_models": null
   }
