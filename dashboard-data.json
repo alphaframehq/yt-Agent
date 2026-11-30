@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-30T05:05:21.849244+00:00",
+  "generated_at_utc": "2026-11-30T06:46:18.530806+00:00",
   "spreadsheet_id": "1RNsITrO_XVqVeY7zTedUbsSWJQVrL7yUSvUPm8-cUUw",
   "tabs": {
     "yt_videos": {
@@ -94,7 +94,7 @@
       "rows": []
     },
     "yt_pipeline_runs": {
-      "count": 25,
+      "count": 27,
       "rows": [
         {
           "run_id": "run_850f5966",
@@ -513,6 +513,41 @@
             ],
             "cross_linked": true
           }
+        },
+        {
+          "run_id": "run_e38a80a1",
+          "started_at": "1796015755",
+          "ttl": "1803791755",
+          "extra_json": {
+            "kind": "daily_run",
+            "topic": "AI Bubble Hai Ya Real Revolution? Dono Side Ka Sach",
+            "pillar": "ai_everything",
+            "long_status": "failed",
+            "long_video_id": null,
+            "shorts_overall": "skipped",
+            "shorts_uploaded": 0,
+            "shorts_video_ids": [],
+            "cross_linked": false
+          }
+        },
+        {
+          "run_id": "run_e8c59dcd",
+          "started_at": "1796017254",
+          "ttl": "1803793254",
+          "extra_json": {
+            "kind": "daily_run",
+            "topic": "AI Se Paise Kaise Kamaye 2026: 5 Real Tareeke (No Scam)",
+            "pillar": "ai_everything",
+            "long_status": "failed",
+            "long_video_id": null,
+            "shorts_overall": "partial",
+            "shorts_uploaded": 2,
+            "shorts_video_ids": [
+              "1_RWG6niwfc",
+              "bx9vY3OKORE"
+            ],
+            "cross_linked": false
+          }
         }
       ]
     },
@@ -525,7 +560,7 @@
       "rows": []
     },
     "yt_topics_queue": {
-      "count": 66,
+      "count": 67,
       "rows": [
         {
           "topic_id": "top_093c6fb1",
@@ -779,7 +814,7 @@
           "topic_id": "top_1af99f31",
           "topic": "AI Bubble Hai Ya Real Revolution? Dono Side Ka Sach",
           "pillar": "ai_everything",
-          "status": "pending",
+          "status": "running",
           "priority": "9",
           "added_at": "1795697836"
         },
@@ -811,7 +846,7 @@
           "topic_id": "top_eeb5be6e",
           "topic": "AI Se Paise Kaise Kamaye 2026: 5 Real Tareeke (No Scam)",
           "pillar": "ai_everything",
-          "status": "pending",
+          "status": "running",
           "priority": "9",
           "added_at": "1795697836"
         },
@@ -1054,6 +1089,14 @@
           "status": "pending",
           "priority": "2",
           "added_at": "1795929913"
+        },
+        {
+          "topic_id": "top_5d7fb6ed",
+          "topic": "3 Artificial Intelligence Stocks I’d Buy Before Nvidia, Even After Jensen Huang’s Return",
+          "pillar": "ai_everything",
+          "status": "pending",
+          "priority": "2",
+          "added_at": "1796015746"
         }
       ]
     },
@@ -1062,7 +1105,7 @@
       "rows": []
     },
     "yt_trends": {
-      "count": 14,
+      "count": 16,
       "rows": [
         {
           "topic_hash": "3ed233e0751d73ae1bed4fea18f16b0f",
@@ -1316,11 +1359,46 @@
             "techmeme"
           ],
           "fetched_at": "1795929921"
+        },
+        {
+          "topic_hash": "ac6ba9ab1a63c2c084d0f834f339a11d",
+          "topic": "3 Artificial Intelligence Stocks I’d Buy Before Nvidia, Even After Jensen Huang’s Return",
+          "pillar": "ai_everything",
+          "angles_json": [
+            "Trending now: 3 Artificial Intelligence Stocks I’d Buy Before Nvidia, Even After Jensen Huang’s Return - Yahoo Finance — what it means for 3 Artificial Intelligence Stocks I’d Buy Before Nvidia, Even After Jensen Huang’s Return",
+            "Trending now: Sources: Nvidia asks neoclouds for lists of their customers and each one's capacity needs before allocating chips, and can pull chips if a data center runs late (The Information) — what it means for 3 Artificial Intelligence Stocks I’d Buy Before Nvidia, Even After Jensen Huang’s Return",
+            "Trending now: 3 Artificial Intelligence Stocks I’d Buy Before Nvidia, Even After Jensen Huang’s Return — what it means for 3 Artificial Intelligence Stocks I’d Buy Before Nvidia, Even After Jensen Huang’s Return",
+            "Trending now: Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027. - The Motley Fool — what it means for 3 Artificial Intelligence Stocks I’d Buy Before Nvidia, Even After Jensen Huang’s Return",
+            "Trending now: In first, IDF and US military hold joint cyber defense drill integrating artificial intelligence - The Jerusalem Post — what it means for 3 Artificial Intelligence Stocks I’d Buy Before Nvidia, Even After Jensen Huang’s Return"
+          ],
+          "sources_json": [
+            "bing_news",
+            "google_news",
+            "techmeme"
+          ],
+          "fetched_at": "1796015744"
+        },
+        {
+          "topic_hash": "0102a391aff29b710b918b0d403f86c9",
+          "topic": "AI Se Paise Kaise Kamaye 2026: 5 Real Tareeke (No Scam)",
+          "pillar": "ai_everything",
+          "angles_json": [
+            "Trending now: Claude and I found a dwarf planet candidate — what it means for AI Se Paise Kaise Kamaye 2026: 5 Real Tareeke (No Scam)",
+            "Trending now: New York Ban AI Chatbot Toys for 5 Years — what it means for AI Se Paise Kaise Kamaye 2026: 5 Real Tareeke (No Scam)",
+            "Trending now: Anthropic has made a major breakthrough in theoretical cryptanalysis — what it means for AI Se Paise Kaise Kamaye 2026: 5 Real Tareeke (No Scam)",
+            "Trending now: Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4 — what it means for AI Se Paise Kaise Kamaye 2026: 5 Real Tareeke (No Scam)",
+            "Trending now: The End of Robot Learning and the Last Research Agenda — what it means for AI Se Paise Kaise Kamaye 2026: 5 Real Tareeke (No Scam)"
+          ],
+          "sources_json": [
+            "hacker_news",
+            "techmeme"
+          ],
+          "fetched_at": "1796015776"
         }
       ]
     },
     "yt_shorts": {
-      "count": 12,
+      "count": 14,
       "rows": [
         {
           "short_id": "short_63e5a853",
@@ -1778,6 +1856,82 @@
             "short_index": 0,
             "format": "short"
           }
+        },
+        {
+          "short_id": "short_16c15314",
+          "parent_topic": "AI Se Paise Kaise Kamaye 2026: 5 Real Tareeke (No Scam)",
+          "topic": "New York Ban AI Chatbot Toys for 5 Years, signaling a massive regulatory shift toward strict",
+          "yt_video_id": "1_RWG6niwfc",
+          "yt_url": "https://youtu.be/1_RWG6niwfc",
+          "title": "New York Ban AI Chatbot Toys for 5 Years, signaling a massive regulatory shift toward strict",
+          "status": "pending_approval",
+          "created_at": "1796017251",
+          "published_at": null,
+          "cost_usd": "0",
+          "extra_json": {
+            "description_preview": "DISCLAIMER: This video is for informational, educational, and software engineering analysis purposes only. Nothing stated here constitutes financial, investment, legal, or tax advice. We do not endors",
+            "description": "DISCLAIMER: This video is for informational, educational, and software engineering analysis purposes only. Nothing stated here constitutes financial, investment, legal, or tax advice. We do not endorse buying or selling any security.\n\nNew York Ban AI Chatbot Toys for 5 Years, signaling a massive regulatory shift toward strict consumer protection in automated interactive hardware. Analyzing AI Se Paise Kaise Kamaye 2026: 5 Real Tareeke (No Scam) requires navigating these exact legislative guardrails. Consumer hardware integration faces heavy friction, meaning sustainable monetization now demands enterprise-facing B2B compliance tools, secure data pipelines, and internal workflow automation that avoids child safety and consumer toy restrictions entirely. Full breakdown hamari long video mein hai — link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\n\nFull narration: New York Ban AI Chatbot Toys for 5 Years, signaling a massive regulatory shift toward strict consumer protection in automated interactive hardware. Analyzing AI Se Paise Kaise Kamaye 2026: 5 Real Tareeke (No Scam) requires navigating these exact legislative guardrails. Consumer hardware integration faces heavy friction, meaning sustainable monetization now demands enterprise-facing B2B compliance tools, secure data pipelines, and internal workflow automation that avoids child safety and consumer toy restrictions entirely. Full breakdown hamari long video mein hai — link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\n\nFull narration: New York Ban AI Chatbot Toys for 5 Years, signaling a massive regulatory shift toward strict consumer protection in automated interactive hardware. Analyzing AI Se Paise Kaise Kamaye 2026: 5 Real Tareeke (No Scam) requires navigating these exact legislative guardrails. Consumer hardware integration faces heavy friction, meaning sustainable monetization now demands enterprise-facing B2B compliance tools, secure data pipelines, and internal workflow automation that avoids child safety and consumer toy restrictions entirely. Full breakdown hamari long video mein hai — link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\n\nWatch next:\n• ChatGPT Wallet: Ab AI Agent Aapke Paise Kharch Karega — https://youtu.be/W0khre5Fxsw\n• Hallucination Kyu Hoti Hai? AI Jhooth Kyu Bolta Hai Explained — https://youtu.be/RfnZrUZSnjY\n\nSources / References:\n• Claude and I found a dwarf planet candidate — Hacker News — https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate\n• New York Ban AI Chatbot Toys for 5 Years — Hacker News — https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot\n• Anthropic has made a major breakthrough in theoretical cryptanalysis — Hacker News — https://twitter.com/AndrewCurran_/status/2127127873802911864\n• Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4 — Hacker News — https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4\n• The End of Robot Learning and the Last Research Agenda — Hacker News — https://vedder.io/misc/end_of_robot_learning.html\n• Trend signals: hacker_news, techmeme",
+            "tags": [
+              "AI Se Paise Kaise Kamaye 2026",
+              "AI",
+              "artificial intelligence",
+              "technology",
+              "future",
+              "explained",
+              "shorts",
+              "tech news",
+              "innovation",
+              "machine learning",
+              "digital future",
+              "tech explained",
+              "AI news",
+              "how it works",
+              "TubePilot AI"
+            ],
+            "thumbnail_url": null,
+            "script_json": "{\"pillar\":\"ai_everything\",\"scenes\":[{\"id\":1,\"section\":\"hook\",\"narration\":\"New York Ban AI Chatbot Toys for 5 Years, signaling a massive regulatory shift toward strict consumer protection in automated interactive hardware.\",\"visual_prompt\":\"New York Ban AI Chatbot Toys for 5 Years, signaling a massive regulatory shift toward strict consumer protection in automated interactive hardware.\",\"visual_type\":\"diagram\",\"chart_type\":null,\"duration_sec\":10,\"citations\":[]},{\"id\":2,\"section\":\"what_changed\",\"narration\":\"Analyzing AI Se Paise Kaise Kamaye 2026: 5 Real Tareeke (No Scam) requires navigating these exact legislative guardrails. Consumer hardware integration faces heavy friction, meaning sustainable monetization now demands enterprise-facing B2B compliance tools, secure data pipelines, and internal workflow automation that avoids child safety and consumer toy restrictions entirely.\",\"visual_prompt\":\"Analyzing AI Se Paise Kaise Kamaye 2026: 5 Real Tareeke (No Scam) requires navigating these exact legislative guardrails. Consumer hardware integration faces heavy friction, meaning sustainable moneti\",\"visual_type\":\"diagram\",\"chart_type\":null,\"duration_sec\":29,\"citations\":[]},{\"id\":3,\"section\":\"cta\",\"narration\":\"Full breakdown hamari long video mein hai — link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\",\"visual_prompt\":\"Full breakdown hamari long video mein hai — link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakd\",\"visual_type\":\"diagram\",\"chart_type\":null,\"duration_sec\":13,\"citations\":[]}],\"seo\":{\"title\":\"New York Ban AI Chatbot Toys for 5 Years, signaling a massive regulatory shift toward strict\",\"description\":\"DISCLAIMER: This video is for informational, educational, and software engineering analysis purposes only. Nothing stated here constitutes financial, investment, legal, or tax advice. We do not endorse buying or selling any security.\\n\\nNew York Ban AI Chatbot Toys for 5 Years, signaling a massive regulatory shift toward strict consumer protection in automated interactive hardware. Analyzing AI Se Paise Kaise Kamaye 2026: 5 Real Tareeke (No Scam) requires navigating these exact legislative guardrails. Consumer hardware integration faces heavy friction, meaning sustainable monetization now demands enterprise-facing B2B compliance tools, secure data pipelines, and internal workflow automation that avoids child safety and consumer toy restrictions entirely. Full breakdown hamari long video mein hai — link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\\n\\nFull narration: New York Ban AI Chatbot Toys for 5 Years, signaling a massive regulatory shift toward strict consumer protection in automated interactive hardware. Analyzing AI Se Paise Kaise Kamaye 2026: 5 Real Tareeke (No Scam) requires navigating these exact legislative guardrails. Consumer hardware integration faces heavy friction, meaning sustainable monetization now demands enterprise-facing B2B compliance tools, secure data pipelines, and internal workflow automation that avoids child safety and consumer toy restrictions entirely. Full breakdown hamari long video mein hai — link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\\n\\nFull narration: New York Ban AI Chatbot Toys for 5 Years, signaling a massive regulatory shift toward strict consumer protection in automated interactive hardware. Analyzing AI Se Paise Kaise Kamaye 2026: 5 Real Tareeke (No Scam) requires navigating these exact legislative guardrails. Consumer hardware integration faces heavy friction, meaning sustainable monetization now demands enterprise-facing B2B compliance tools, secure data pipelines, and internal workflow automation that avoids child safety and consumer toy restrictions entirely. Full breakdown hamari long video mein hai — link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\",\"tags\":[\"AI Se Paise Kaise Kamaye 2026\",\"AI\",\"artificial intelligence\",\"technology\",\"future\",\"explained\",\"shorts\",\"tech news\",\"innovation\",\"machine learning\",\"digital future\",\"tech explained\",\"AI news\",\"how it works\",\"TubePilot AI\"],\"chapters\":[]},\"meta\":{\"word_count\":102,\"estimated_duration_sec\":41},\"aspect_ratio\":\"9:16\"}",
+            "duration_sec": 51.4,
+            "short_index": 1,
+            "format": "short"
+          }
+        },
+        {
+          "short_id": "short_1e2768c6",
+          "parent_topic": "AI Se Paise Kaise Kamaye 2026: 5 Real Tareeke (No Scam)",
+          "topic": "Nvidia reportedly cuts gaming GPU supply by another 20 to 30 percent for Q4, redirecting",
+          "yt_video_id": "bx9vY3OKORE",
+          "yt_url": "https://youtu.be/bx9vY3OKORE",
+          "title": "Nvidia reportedly cuts gaming GPU supply by another 20 to 30 percent for Q4, redirecting",
+          "status": "pending_approval",
+          "created_at": "1796017253",
+          "published_at": null,
+          "cost_usd": "0",
+          "extra_json": {
+            "description_preview": "DISCLAIMER: This video is for informational, educational, and software engineering analysis purposes only. Nothing stated here constitutes financial, investment, legal, or tax advice. We do not endors",
+            "description": "DISCLAIMER: This video is for informational, educational, and software engineering analysis purposes only. Nothing stated here constitutes financial, investment, legal, or tax advice. We do not endorse buying or selling any security.\n\nNvidia reportedly cuts gaming GPU supply by another 20 to 30 percent for Q4, redirecting essential silicon wafers toward high-margin data center infrastructure. For anyone tracking AI Se Paise Kaise Kamaye 2026: 5 Real Tareeke (No Scam), hardware scarcity means raw compute is expensive. The viable engineering path is algorithmic efficiency: building quantized model wrappers, optimized inference runtimes, and lightweight API microservices that run efficiently on constrained hardware without requiring massive dedicated server clusters. Full breakdown hamari long video mein hai — link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\n\nFull narration: Nvidia reportedly cuts gaming GPU supply by another 20 to 30 percent for Q4, redirecting essential silicon wafers toward high-margin data center infrastructure. For anyone tracking AI Se Paise Kaise Kamaye 2026: 5 Real Tareeke (No Scam), hardware scarcity means raw compute is expensive. The viable engineering path is algorithmic efficiency: building quantized model wrappers, optimized inference runtimes, and lightweight API microservices that run efficiently on constrained hardware without requiring massive dedicated server clusters. Full breakdown hamari long video mein hai — link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\n\nFull narration: Nvidia reportedly cuts gaming GPU supply by another 20 to 30 percent for Q4, redirecting essential silicon wafers toward high-margin data center infrastructure. For anyone tracking AI Se Paise Kaise Kamaye 2026: 5 Real Tareeke (No Scam), hardware scarcity means raw compute is expensive. The viable engineering path is algorithmic efficiency: building quantized model wrappers, optimized inference runtimes, and lightweight API microservices that run efficiently on constrained hardware without requiring massive dedicated server clusters. Full breakdown hamari long video mein hai — link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\n\nWatch next:\n• ChatGPT Wallet: Ab AI Agent Aapke Paise Kharch Karega — https://youtu.be/W0khre5Fxsw\n• Hallucination Kyu Hoti Hai? AI Jhooth Kyu Bolta Hai Explained — https://youtu.be/RfnZrUZSnjY\n\nSources / References:\n• Claude and I found a dwarf planet candidate — Hacker News — https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate\n• New York Ban AI Chatbot Toys for 5 Years — Hacker News — https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot\n• Anthropic has made a major breakthrough in theoretical cryptanalysis — Hacker News — https://twitter.com/AndrewCurran_/status/2127127873802911864\n• Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4 — Hacker News — https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4\n• The End of Robot Learning and the Last Research Agenda — Hacker News — https://vedder.io/misc/end_of_robot_learning.html\n• Trend signals: hacker_news, techmeme",
+            "tags": [
+              "AI Se Paise Kaise Kamaye 2026",
+              "AI",
+              "artificial intelligence",
+              "technology",
+              "future",
+              "explained",
+              "shorts",
+              "tech news",
+              "innovation",
+              "machine learning",
+              "digital future",
+              "tech explained",
+              "AI news",
+              "how it works",
+              "TubePilot AI"
+            ],
+            "thumbnail_url": null,
+            "script_json": "{\"pillar\":\"ai_everything\",\"scenes\":[{\"id\":1,\"section\":\"hook\",\"narration\":\"Nvidia reportedly cuts gaming GPU supply by another 20 to 30 percent for Q4, redirecting essential silicon wafers toward high-margin data center infrastructure.\",\"visual_prompt\":\"Nvidia reportedly cuts gaming GPU supply by another 20 to 30 percent for Q4, redirecting essential silicon wafers toward high-margin data center infrastructure.\",\"visual_type\":\"diagram\",\"chart_type\":null,\"duration_sec\":12,\"citations\":[]},{\"id\":2,\"section\":\"what_changed\",\"narration\":\"For anyone tracking AI Se Paise Kaise Kamaye 2026: 5 Real Tareeke (No Scam), hardware scarcity means raw compute is expensive. The viable engineering path is algorithmic efficiency: building quantized model wrappers, optimized inference runtimes, and lightweight API microservices that run efficiently on constrained hardware without requiring massive dedicated server clusters.\",\"visual_prompt\":\"For anyone tracking AI Se Paise Kaise Kamaye 2026: 5 Real Tareeke (No Scam), hardware scarcity means raw compute is expensive. The viable engineering path is algorithmic efficiency: building quantized\",\"visual_type\":\"diagram\",\"chart_type\":null,\"duration_sec\":27,\"citations\":[]},{\"id\":3,\"section\":\"cta\",\"narration\":\"Full breakdown hamari long video mein hai — link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\",\"visual_prompt\":\"Full breakdown hamari long video mein hai — link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakd\",\"visual_type\":\"diagram\",\"chart_type\":null,\"duration_sec\":13,\"citations\":[]}],\"seo\":{\"title\":\"Nvidia reportedly cuts gaming GPU supply by another 20 to 30 percent for Q4, redirecting\",\"description\":\"DISCLAIMER: This video is for informational, educational, and software engineering analysis purposes only. Nothing stated here constitutes financial, investment, legal, or tax advice. We do not endorse buying or selling any security.\\n\\nNvidia reportedly cuts gaming GPU supply by another 20 to 30 percent for Q4, redirecting essential silicon wafers toward high-margin data center infrastructure. For anyone tracking AI Se Paise Kaise Kamaye 2026: 5 Real Tareeke (No Scam), hardware scarcity means raw compute is expensive. The viable engineering path is algorithmic efficiency: building quantized model wrappers, optimized inference runtimes, and lightweight API microservices that run efficiently on constrained hardware without requiring massive dedicated server clusters. Full breakdown hamari long video mein hai — link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\\n\\nFull narration: Nvidia reportedly cuts gaming GPU supply by another 20 to 30 percent for Q4, redirecting essential silicon wafers toward high-margin data center infrastructure. For anyone tracking AI Se Paise Kaise Kamaye 2026: 5 Real Tareeke (No Scam), hardware scarcity means raw compute is expensive. The viable engineering path is algorithmic efficiency: building quantized model wrappers, optimized inference runtimes, and lightweight API microservices that run efficiently on constrained hardware without requiring massive dedicated server clusters. Full breakdown hamari long video mein hai — link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\\n\\nFull narration: Nvidia reportedly cuts gaming GPU supply by another 20 to 30 percent for Q4, redirecting essential silicon wafers toward high-margin data center infrastructure. For anyone tracking AI Se Paise Kaise Kamaye 2026: 5 Real Tareeke (No Scam), hardware scarcity means raw compute is expensive. The viable engineering path is algorithmic efficiency: building quantized model wrappers, optimized inference runtimes, and lightweight API microservices that run efficiently on constrained hardware without requiring massive dedicated server clusters. Full breakdown hamari long video mein hai — link in description. If you enjoy deep-dive architectural teardowns and institutional financial models, hit subscribe and ring the bell for our daily breakdowns.\",\"tags\":[\"AI Se Paise Kaise Kamaye 2026\",\"AI\",\"artificial intelligence\",\"technology\",\"future\",\"explained\",\"shorts\",\"tech news\",\"innovation\",\"machine learning\",\"digital future\",\"tech explained\",\"AI news\",\"how it works\",\"TubePilot AI\"],\"chapters\":[]},\"meta\":{\"word_count\":105,\"estimated_duration_sec\":41},\"aspect_ratio\":\"9:16\"}",
+            "duration_sec": 50.433333,
+            "short_index": 2,
+            "format": "short"
+          }
         }
       ]
     }
@@ -1787,14 +1941,14 @@
     "videos_by_status": {
       "pending_approval": 2
     },
-    "queue_total": 66,
+    "queue_total": 67,
     "queue_by_status": {
-      "running": 13,
-      "pending": 53
+      "running": 15,
+      "pending": 52
     },
     "pending_requests": 0,
     "requests_total": 0,
-    "pipeline_runs_total": 25,
+    "pipeline_runs_total": 27,
     "config_keys": [],
     "active_models": null
   }
