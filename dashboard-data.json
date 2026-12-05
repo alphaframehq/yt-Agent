@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-05T04:53:15.242037+00:00",
+  "generated_at_utc": "2026-12-05T05:52:34.192915+00:00",
   "spreadsheet_id": "1RNsITrO_XVqVeY7zTedUbsSWJQVrL7yUSvUPm8-cUUw",
   "tabs": {
     "yt_videos": {
@@ -137,7 +137,7 @@
       "rows": []
     },
     "yt_pipeline_runs": {
-      "count": 35,
+      "count": 37,
       "rows": [
         {
           "run_id": "run_850f5966",
@@ -723,6 +723,38 @@
             "shorts_video_ids": [],
             "cross_linked": false
           }
+        },
+        {
+          "run_id": "run_69b141c4",
+          "started_at": "1796446764",
+          "ttl": "1804222764",
+          "extra_json": {
+            "kind": "daily_run",
+            "topic": "Fine-Tuning vs Prompting vs RAG: Kab Kya Use Karein?",
+            "pillar": "ai_everything",
+            "long_status": "failed",
+            "long_video_id": null,
+            "shorts_overall": "skipped",
+            "shorts_uploaded": 0,
+            "shorts_video_ids": [],
+            "cross_linked": false
+          }
+        },
+        {
+          "run_id": "run_3b9ef0a9",
+          "started_at": "1796446782",
+          "ttl": "1804222782",
+          "extra_json": {
+            "kind": "daily_run",
+            "topic": "Diffusion Models: AI Images Aur Videos Kaise Banata Hai",
+            "pillar": "ai_everything",
+            "long_status": "failed",
+            "long_video_id": null,
+            "shorts_overall": "skipped",
+            "shorts_uploaded": 0,
+            "shorts_video_ids": [],
+            "cross_linked": false
+          }
         }
       ]
     },
@@ -735,7 +767,7 @@
       "rows": []
     },
     "yt_topics_queue": {
-      "count": 72,
+      "count": 73,
       "rows": [
         {
           "topic_id": "top_093c6fb1",
@@ -869,7 +901,7 @@
           "topic_id": "top_5800ed4a",
           "topic": "Fine-Tuning vs Prompting vs RAG: Kab Kya Use Karein?",
           "pillar": "ai_everything",
-          "status": "pending",
+          "status": "running",
           "priority": "8",
           "added_at": "1795697836"
         },
@@ -909,7 +941,7 @@
           "topic_id": "top_98e08b51",
           "topic": "Diffusion Models: AI Images Aur Videos Kaise Banata Hai",
           "pillar": "ai_everything",
-          "status": "pending",
+          "status": "running",
           "priority": "8",
           "added_at": "1795697836"
         },
@@ -1312,6 +1344,14 @@
           "status": "pending",
           "priority": "2",
           "added_at": "1796360954"
+        },
+        {
+          "topic_id": "top_0d29932f",
+          "topic": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+          "pillar": "ai_everything",
+          "status": "pending",
+          "priority": "2",
+          "added_at": "1796446757"
         }
       ]
     },
@@ -1320,7 +1360,7 @@
       "rows": []
     },
     "yt_trends": {
-      "count": 22,
+      "count": 23,
       "rows": [
         {
           "topic_hash": "3ed233e0751d73ae1bed4fea18f16b0f",
@@ -1717,6 +1757,25 @@
             "techmeme"
           ],
           "fetched_at": "1796360953"
+        },
+        {
+          "topic_hash": "a03423b3d252e5585de3ce33cf991add",
+          "topic": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+          "pillar": "ai_everything",
+          "angles_json": [
+            "Trending now: Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls — what it means for Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+            "Trending now: Nvidia didn't file 10-Q after identifying \"material weaknesses in its internal control over financial reporting\"; it is investigating Ajay Puri's relationship (Anissa Gardizy/Wall Street Journal) — what it means for Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+            "Trending now: MARKETS LIVE: Wall Street tumbles as artificial intelligence sell-off and weak jobs data rattle investors — what it means for Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+            "Trending now: 21.2% of Cathie Wood’s Portfolio Is Invested in These 3 Artificial Intelligence (AI) Stocks - Nasdaq — what it means for Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+            "Trending now: Anthropic stock soars Monday as CEO pushes for federal regulations on artificial intelligence industry — what it means for Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls"
+          ],
+          "sources_json": [
+            "bing_news",
+            "google_news",
+            "hacker_news",
+            "techmeme"
+          ],
+          "fetched_at": "1796446755"
         }
       ]
     },
@@ -2379,14 +2438,14 @@
     "videos_by_status": {
       "pending_approval": 3
     },
-    "queue_total": 72,
+    "queue_total": 73,
     "queue_by_status": {
-      "running": 23,
-      "pending": 49
+      "running": 25,
+      "pending": 48
     },
     "pending_requests": 0,
     "requests_total": 0,
-    "pipeline_runs_total": 35,
+    "pipeline_runs_total": 37,
     "config_keys": [],
     "active_models": null
   }
