@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-07T05:07:04.549945+00:00",
+  "generated_at_utc": "2026-12-07T06:47:05.935451+00:00",
   "spreadsheet_id": "1RNsITrO_XVqVeY7zTedUbsSWJQVrL7yUSvUPm8-cUUw",
   "tabs": {
     "yt_videos": {
@@ -137,7 +137,7 @@
       "rows": []
     },
     "yt_pipeline_runs": {
-      "count": 39,
+      "count": 41,
       "rows": [
         {
           "run_id": "run_850f5966",
@@ -787,6 +787,38 @@
             "shorts_video_ids": [],
             "cross_linked": false
           }
+        },
+        {
+          "run_id": "run_86a95454",
+          "started_at": "1796620716",
+          "ttl": "1804396716",
+          "extra_json": {
+            "kind": "daily_run",
+            "topic": "Kya AI Kabhi Conscious Ho Sakta Hai? Science Kya Kehti Hai",
+            "pillar": "ai_everything",
+            "long_status": "failed",
+            "long_video_id": null,
+            "shorts_overall": "skipped",
+            "shorts_uploaded": 0,
+            "shorts_video_ids": [],
+            "cross_linked": false
+          }
+        },
+        {
+          "run_id": "run_f00ae2b6",
+          "started_at": "1796620734",
+          "ttl": "1804396734",
+          "extra_json": {
+            "kind": "daily_run",
+            "topic": "Free AI vs Paid AI: ₹2000/Month Dena Worth Hai Ya Nahi?",
+            "pillar": "ai_everything",
+            "long_status": "failed",
+            "long_video_id": null,
+            "shorts_overall": "skipped",
+            "shorts_uploaded": 0,
+            "shorts_video_ids": [],
+            "cross_linked": false
+          }
         }
       ]
     },
@@ -799,7 +831,7 @@
       "rows": []
     },
     "yt_topics_queue": {
-      "count": 74,
+      "count": 75,
       "rows": [
         {
           "topic_id": "top_093c6fb1",
@@ -1061,7 +1093,7 @@
           "topic_id": "top_9c8b73d3",
           "topic": "Kya AI Kabhi Conscious Ho Sakta Hai? Science Kya Kehti Hai",
           "pillar": "ai_everything",
-          "status": "pending",
+          "status": "running",
           "priority": "8",
           "added_at": "1795697836"
         },
@@ -1069,7 +1101,7 @@
           "topic_id": "top_5bc0e66e",
           "topic": "Free AI vs Paid AI: ₹2000/Month Dena Worth Hai Ya Nahi?",
           "pillar": "ai_everything",
-          "status": "pending",
+          "status": "running",
           "priority": "8",
           "added_at": "1795697836"
         },
@@ -1392,6 +1424,14 @@
           "status": "pending",
           "priority": "2",
           "added_at": "1796533255"
+        },
+        {
+          "topic_id": "top_f702fb30",
+          "topic": "Outset, whose AI agents help Microsoft and other companies conduct customer surveys, raised an $80M Series C led by Scale Venture Partners a",
+          "pillar": "ai_everything",
+          "status": "pending",
+          "priority": "2",
+          "added_at": "1796620710"
         }
       ]
     },
@@ -1400,7 +1440,7 @@
       "rows": []
     },
     "yt_trends": {
-      "count": 24,
+      "count": 25,
       "rows": [
         {
           "topic_hash": "3ed233e0751d73ae1bed4fea18f16b0f",
@@ -1834,6 +1874,24 @@
             "techmeme"
           ],
           "fetched_at": "1796533254"
+        },
+        {
+          "topic_hash": "36db02edac542a9eb85f0e42dfe5b115",
+          "topic": "Outset, whose AI agents help Microsoft and other companies conduct customer surveys, raised an $80M Series C led by Scale Venture Partners a",
+          "pillar": "ai_everything",
+          "angles_json": [
+            "Trending now: Outset, whose AI agents help Microsoft and other companies conduct customer surveys, raised an $80M Series C led by Scale Venture Partners at an $800M valuation (Nick Lichtenberg/Fortune) — what it means for Outset, whose AI agents help Microsoft and other companies conduct customer surveys, raised an $80M Series C led by Scale Venture Partners a",
+            "Trending now: Augment, which develops AI agents for logistics workflows, raised a $100M Series B led by Generation Investment Management, taking its total funding to $210M (Patrick Hatzis/FreightWaves) — what it means for Outset, whose AI agents help Microsoft and other companies conduct customer surveys, raised an $80M Series C led by Scale Venture Partners a",
+            "Trending now: Vibe coding startup Anything says it is winding down its AI-powered app builder by January 4; Anything had raised funding at a $100M valuation in September 2025 (Jagmeet Singh/TechCrunch) — what it means for Outset, whose AI agents help Microsoft and other companies conduct customer surveys, raised an $80M Series C led by Scale Venture Partners a",
+            "Trending now: Slovenia-based Sunrise Robotics, which builds AI-powered robotic work cells to help factories in Europe automate tasks, raised a $40M Series A led by Atomico (John Reynolds/Tech.eu) — what it means for Outset, whose AI agents help Microsoft and other companies conduct customer surveys, raised an $80M Series C led by Scale Venture Partners a",
+            "Trending now: Filing: China's Moore Threads delivered 20K GPUs for an AI training cluster, its largest such batch; the unnamed customer says the cluster is powered on (Bloomberg) — what it means for Outset, whose AI agents help Microsoft and other companies conduct customer surveys, raised an $80M Series C led by Scale Venture Partners a"
+          ],
+          "sources_json": [
+            "bing_news",
+            "google_news",
+            "techmeme"
+          ],
+          "fetched_at": "1796620709"
         }
       ]
     },
@@ -2496,14 +2554,14 @@
     "videos_by_status": {
       "pending_approval": 3
     },
-    "queue_total": 74,
+    "queue_total": 75,
     "queue_by_status": {
-      "running": 27,
-      "pending": 47
+      "running": 29,
+      "pending": 46
     },
     "pending_requests": 0,
     "requests_total": 0,
-    "pipeline_runs_total": 39,
+    "pipeline_runs_total": 41,
     "config_keys": [],
     "active_models": null
   }
