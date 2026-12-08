@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-08T04:39:00.514736+00:00",
+  "generated_at_utc": "2026-12-08T05:54:28.850149+00:00",
   "spreadsheet_id": "1RNsITrO_XVqVeY7zTedUbsSWJQVrL7yUSvUPm8-cUUw",
   "tabs": {
     "yt_videos": {
@@ -137,7 +137,7 @@
       "rows": []
     },
     "yt_pipeline_runs": {
-      "count": 41,
+      "count": 43,
       "rows": [
         {
           "run_id": "run_850f5966",
@@ -819,6 +819,38 @@
             "shorts_video_ids": [],
             "cross_linked": false
           }
+        },
+        {
+          "run_id": "run_faa246cf",
+          "started_at": "1796706289",
+          "ttl": "1804482289",
+          "extra_json": {
+            "kind": "daily_run",
+            "topic": "AI Par Kitna Trust Karein? Medical Aur Legal Advice Ka Khatra",
+            "pillar": "ai_everything",
+            "long_status": "failed",
+            "long_video_id": null,
+            "shorts_overall": "skipped",
+            "shorts_uploaded": 0,
+            "shorts_video_ids": [],
+            "cross_linked": false
+          }
+        },
+        {
+          "run_id": "run_876dbcfc",
+          "started_at": "1796706306",
+          "ttl": "1804482306",
+          "extra_json": {
+            "kind": "daily_run",
+            "topic": "Kya India AI Race Me Peeche Hai Ya Aage? Sarvam, Compute Aur Talent",
+            "pillar": "ai_everything",
+            "long_status": "failed",
+            "long_video_id": null,
+            "shorts_overall": "skipped",
+            "shorts_uploaded": 0,
+            "shorts_video_ids": [],
+            "cross_linked": false
+          }
         }
       ]
     },
@@ -831,7 +863,7 @@
       "rows": []
     },
     "yt_topics_queue": {
-      "count": 75,
+      "count": 76,
       "rows": [
         {
           "topic_id": "top_093c6fb1",
@@ -1133,7 +1165,7 @@
           "topic_id": "top_c5b87bdb",
           "topic": "AI Par Kitna Trust Karein? Medical Aur Legal Advice Ka Khatra",
           "pillar": "ai_everything",
-          "status": "pending",
+          "status": "running",
           "priority": "8",
           "added_at": "1795697836"
         },
@@ -1149,7 +1181,7 @@
           "topic_id": "top_98fa8871",
           "topic": "Kya India AI Race Me Peeche Hai Ya Aage? Sarvam, Compute Aur Talent",
           "pillar": "ai_everything",
-          "status": "pending",
+          "status": "running",
           "priority": "8",
           "added_at": "1795697836"
         },
@@ -1432,6 +1464,14 @@
           "status": "pending",
           "priority": "2",
           "added_at": "1796620710"
+        },
+        {
+          "topic_id": "top_def9ce94",
+          "topic": "Fact-Checking Trump’s Statements on Nvidia’s Chips, A.I. and Data Centers",
+          "pillar": "ai_everything",
+          "status": "pending",
+          "priority": "2",
+          "added_at": "1796706282"
         }
       ]
     },
@@ -1440,7 +1480,7 @@
       "rows": []
     },
     "yt_trends": {
-      "count": 25,
+      "count": 26,
       "rows": [
         {
           "topic_hash": "3ed233e0751d73ae1bed4fea18f16b0f",
@@ -1892,6 +1932,24 @@
             "techmeme"
           ],
           "fetched_at": "1796620709"
+        },
+        {
+          "topic_hash": "93bc90fdca21faf83b41ab9e614a62b0",
+          "topic": "Fact-Checking Trump’s Statements on Nvidia’s Chips, A.I. and Data Centers",
+          "pillar": "ai_everything",
+          "angles_json": [
+            "Trending now: Fact-Checking Trump’s Statements on Nvidia’s Chips, A.I. and Data Centers - The New York Times — what it means for Fact-Checking Trump’s Statements on Nvidia’s Chips, A.I. and Data Centers",
+            "Trending now: Transcript: Tim Teter said Nvidia blocked several Super Micro deals over concerns about potential end users; Nvidia tracks who buys its chips via server makers (Bloomberg) — what it means for Fact-Checking Trump’s Statements on Nvidia’s Chips, A.I. and Data Centers",
+            "Trending now: Sources: Anthropic found a weakness in elliptic curve cryptography in October, and OpenAI largely replicated it in November, raising fears at the NSA (New York Times) — what it means for Fact-Checking Trump’s Statements on Nvidia’s Chips, A.I. and Data Centers",
+            "Trending now: Transcript: Tim Teter said he told Jensen Huang \"right away\" of an Oct. 2025 Megaspeed sales block, contradicting Huang, who said he learned \"quite a bit later\" (Dan Mangan/CNBC) — what it means for Fact-Checking Trump’s Statements on Nvidia’s Chips, A.I. and Data Centers",
+            "Trending now: Transcript: Nvidia's board asked Tim Teter whether he would resign if it reinstated Jensen Huang as CEO; Teter responded he wanted to stay and help the company (Brody Ford/Bloomberg) — what it means for Fact-Checking Trump’s Statements on Nvidia’s Chips, A.I. and Data Centers"
+          ],
+          "sources_json": [
+            "bing_news",
+            "google_news",
+            "techmeme"
+          ],
+          "fetched_at": "1796706281"
         }
       ]
     },
@@ -2554,14 +2612,14 @@
     "videos_by_status": {
       "pending_approval": 3
     },
-    "queue_total": 75,
+    "queue_total": 76,
     "queue_by_status": {
-      "running": 29,
-      "pending": 46
+      "running": 31,
+      "pending": 45
     },
     "pending_requests": 0,
     "requests_total": 0,
-    "pipeline_runs_total": 41,
+    "pipeline_runs_total": 43,
     "config_keys": [],
     "active_models": null
   }
