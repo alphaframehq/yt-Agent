@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-10T05:34:01.848585+00:00",
+  "generated_at_utc": "2026-12-10T07:37:04.900437+00:00",
   "spreadsheet_id": "1RNsITrO_XVqVeY7zTedUbsSWJQVrL7yUSvUPm8-cUUw",
   "tabs": {
     "yt_videos": {
@@ -137,7 +137,7 @@
       "rows": []
     },
     "yt_pipeline_runs": {
-      "count": 45,
+      "count": 47,
       "rows": [
         {
           "run_id": "run_850f5966",
@@ -883,6 +883,38 @@
             "shorts_video_ids": [],
             "cross_linked": false
           }
+        },
+        {
+          "run_id": "run_586244c1",
+          "started_at": "1796881370",
+          "ttl": "1804657370",
+          "extra_json": {
+            "kind": "daily_run",
+            "topic": "Myth vs Reality: Kya AI Sab Kuch Jaanta Hai?",
+            "pillar": "ai_everything",
+            "long_status": "failed",
+            "long_video_id": null,
+            "shorts_overall": "skipped",
+            "shorts_uploaded": 0,
+            "shorts_video_ids": [],
+            "cross_linked": false
+          }
+        },
+        {
+          "run_id": "run_a78d98f9",
+          "started_at": "1796881387",
+          "ttl": "1804657387",
+          "extra_json": {
+            "kind": "daily_run",
+            "topic": "AI vs Human Coder: Kaun Jeetega? Live Challenge",
+            "pillar": "ai_everything",
+            "long_status": "failed",
+            "long_video_id": null,
+            "shorts_overall": "skipped",
+            "shorts_uploaded": 0,
+            "shorts_video_ids": [],
+            "cross_linked": false
+          }
         }
       ]
     },
@@ -895,7 +927,7 @@
       "rows": []
     },
     "yt_topics_queue": {
-      "count": 77,
+      "count": 78,
       "rows": [
         {
           "topic_id": "top_093c6fb1",
@@ -1261,7 +1293,7 @@
           "topic_id": "top_dc677a51",
           "topic": "Myth vs Reality: Kya AI Sab Kuch Jaanta Hai?",
           "pillar": "ai_everything",
-          "status": "pending",
+          "status": "running",
           "priority": "8",
           "added_at": "1795697836"
         },
@@ -1269,7 +1301,7 @@
           "topic_id": "top_ea4c1345",
           "topic": "AI vs Human Coder: Kaun Jeetega? Live Challenge",
           "pillar": "ai_everything",
-          "status": "pending",
+          "status": "running",
           "priority": "8",
           "added_at": "1795697836"
         },
@@ -1512,6 +1544,14 @@
           "status": "pending",
           "priority": "2",
           "added_at": "1796794106"
+        },
+        {
+          "topic_id": "top_7e329295",
+          "topic": "An OpenAI analysis of 0.1% of ChatGPT queries finds that power users and complex coding requests substantially drive up average water and en",
+          "pillar": "ai_everything",
+          "status": "pending",
+          "priority": "2",
+          "added_at": "1796881363"
         }
       ]
     },
@@ -1520,7 +1560,7 @@
       "rows": []
     },
     "yt_trends": {
-      "count": 27,
+      "count": 28,
       "rows": [
         {
           "topic_hash": "3ed233e0751d73ae1bed4fea18f16b0f",
@@ -2007,6 +2047,24 @@
             "techmeme"
           ],
           "fetched_at": "1796794104"
+        },
+        {
+          "topic_hash": "9c53c01ff746400f786ceb82878ec3e9",
+          "topic": "An OpenAI analysis of 0.1% of ChatGPT queries finds that power users and complex coding requests substantially drive up average water and en",
+          "pillar": "ai_everything",
+          "angles_json": [
+            "Trending now: An OpenAI analysis of 0.1% of ChatGPT queries finds that power users and complex coding requests substantially drive up average water and energy used in a query (Molly Taft/Wired) — what it means for An OpenAI analysis of 0.1% of ChatGPT queries finds that power users and complex coding requests substantially drive up average water and en",
+            "Trending now: Designing deep-learning models that require less memory and power when deployed - MIT News — what it means for An OpenAI analysis of 0.1% of ChatGPT queries finds that power users and complex coding requests substantially drive up average water and en",
+            "Trending now: OpenAI's Sam Altman says human-level AI is coming but will change world much less than we think — what it means for An OpenAI analysis of 0.1% of ChatGPT queries finds that power users and complex coding requests substantially drive up average water and en",
+            "Trending now: Prediction: This Artificial Intelligence (AI) Memory Stock Will Go Parabolic After Dec. 17 — what it means for An OpenAI analysis of 0.1% of ChatGPT queries finds that power users and complex coding requests substantially drive up average water and en",
+            "Trending now: Artificial Intelligence Stocks Under $10 — what it means for An OpenAI analysis of 0.1% of ChatGPT queries finds that power users and complex coding requests substantially drive up average water and en"
+          ],
+          "sources_json": [
+            "bing_news",
+            "google_news",
+            "techmeme"
+          ],
+          "fetched_at": "1796881362"
         }
       ]
     },
@@ -2669,14 +2727,14 @@
     "videos_by_status": {
       "pending_approval": 3
     },
-    "queue_total": 77,
+    "queue_total": 78,
     "queue_by_status": {
-      "running": 33,
-      "pending": 44
+      "running": 35,
+      "pending": 43
     },
     "pending_requests": 0,
     "requests_total": 0,
-    "pipeline_runs_total": 45,
+    "pipeline_runs_total": 47,
     "config_keys": [],
     "active_models": null
   }
