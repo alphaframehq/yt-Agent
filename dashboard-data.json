@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-11T05:12:01.543706+00:00",
+  "generated_at_utc": "2026-12-11T07:07:10.859234+00:00",
   "spreadsheet_id": "1RNsITrO_XVqVeY7zTedUbsSWJQVrL7yUSvUPm8-cUUw",
   "tabs": {
     "yt_videos": {
@@ -137,7 +137,7 @@
       "rows": []
     },
     "yt_pipeline_runs": {
-      "count": 47,
+      "count": 49,
       "rows": [
         {
           "run_id": "run_850f5966",
@@ -915,6 +915,38 @@
             "shorts_video_ids": [],
             "cross_linked": false
           }
+        },
+        {
+          "run_id": "run_e24832f3",
+          "started_at": "1796967344",
+          "ttl": "1804743344",
+          "extra_json": {
+            "kind": "daily_run",
+            "topic": "AI Leak: GPT-7 Aur Gemini 5 Rumours — Kya Sach Hai?",
+            "pillar": "ai_everything",
+            "long_status": "failed",
+            "long_video_id": null,
+            "shorts_overall": "skipped",
+            "shorts_uploaded": 0,
+            "shorts_video_ids": [],
+            "cross_linked": false
+          }
+        },
+        {
+          "run_id": "run_3340e106",
+          "started_at": "1796967363",
+          "ttl": "1804743363",
+          "extra_json": {
+            "kind": "daily_run",
+            "topic": "Kya AI Robots 2027 Me Ghar Aa Jayenge? Humanoid Robot Race",
+            "pillar": "ai_everything",
+            "long_status": "failed",
+            "long_video_id": null,
+            "shorts_overall": "skipped",
+            "shorts_uploaded": 0,
+            "shorts_video_ids": [],
+            "cross_linked": false
+          }
         }
       ]
     },
@@ -927,7 +959,7 @@
       "rows": []
     },
     "yt_topics_queue": {
-      "count": 78,
+      "count": 79,
       "rows": [
         {
           "topic_id": "top_093c6fb1",
@@ -1325,7 +1357,7 @@
           "topic_id": "top_68e4e80c",
           "topic": "AI Leak: GPT-7 Aur Gemini 5 Rumours — Kya Sach Hai?",
           "pillar": "ai_everything",
-          "status": "pending",
+          "status": "running",
           "priority": "8",
           "added_at": "1795697836"
         },
@@ -1357,7 +1389,7 @@
           "topic_id": "top_11bda425",
           "topic": "Kya AI Robots 2027 Me Ghar Aa Jayenge? Humanoid Robot Race",
           "pillar": "ai_everything",
-          "status": "pending",
+          "status": "running",
           "priority": "8",
           "added_at": "1795697836"
         },
@@ -1552,6 +1584,14 @@
           "status": "pending",
           "priority": "2",
           "added_at": "1796881363"
+        },
+        {
+          "topic_id": "top_73664d8c",
+          "topic": "Prediction: The Fed's Latest Rate Hike Will Be Huge for Artificial Intelligence (AI) Stocks. Here's the One I'd Buy.",
+          "pillar": "ai_everything",
+          "status": "pending",
+          "priority": "2",
+          "added_at": "1796967336"
         }
       ]
     },
@@ -1560,7 +1600,7 @@
       "rows": []
     },
     "yt_trends": {
-      "count": 28,
+      "count": 29,
       "rows": [
         {
           "topic_hash": "3ed233e0751d73ae1bed4fea18f16b0f",
@@ -2065,6 +2105,23 @@
             "techmeme"
           ],
           "fetched_at": "1796881362"
+        },
+        {
+          "topic_hash": "9605b80cb46a7d74757b62c56036d918",
+          "topic": "Prediction: The Fed's Latest Rate Hike Will Be Huge for Artificial Intelligence (AI) Stocks. Here's the One I'd Buy.",
+          "pillar": "ai_everything",
+          "angles_json": [
+            "Trending now: Prediction: The Fed's Latest Rate Hike Will Be Huge for Artificial Intelligence (AI) Stocks. Here's the One I'd Buy. - The Motley Fool — what it means for Prediction: The Fed's Latest Rate Hike Will Be Huge for Artificial Intelligence (AI) Stocks. Here's the One I'd Buy.",
+            "Trending now: Cybersecurity Executives Testify on U.S. Readiness for Artificial Intelligence-based Attacks - C-SPAN — what it means for Prediction: The Fed's Latest Rate Hike Will Be Huge for Artificial Intelligence (AI) Stocks. Here's the One I'd Buy.",
+            "Trending now: The Real Difference Between Human And Artificial Intelligence Isn't What You Think — what it means for Prediction: The Fed's Latest Rate Hike Will Be Huge for Artificial Intelligence (AI) Stocks. Here's the One I'd Buy.",
+            "Trending now: Artificial Intelligence in Mental Health Market Forecast to Grow from $1.70 Billion (2025) to $8.38 Billion by 2035, Profiling Wysa, Woebot Health, Limbic & Youper — what it means for Prediction: The Fed's Latest Rate Hike Will Be Huge for Artificial Intelligence (AI) Stocks. Here's the One I'd Buy.",
+            "Trending now: Nicola Jennings on artificial intelligence – cartoon - The Guardian — what it means for Prediction: The Fed's Latest Rate Hike Will Be Huge for Artificial Intelligence (AI) Stocks. Here's the One I'd Buy."
+          ],
+          "sources_json": [
+            "bing_news",
+            "google_news"
+          ],
+          "fetched_at": "1796967334"
         }
       ]
     },
@@ -2727,14 +2784,14 @@
     "videos_by_status": {
       "pending_approval": 3
     },
-    "queue_total": 78,
+    "queue_total": 79,
     "queue_by_status": {
-      "running": 35,
-      "pending": 43
+      "running": 37,
+      "pending": 42
     },
     "pending_requests": 0,
     "requests_total": 0,
-    "pipeline_runs_total": 47,
+    "pipeline_runs_total": 49,
     "config_keys": [],
     "active_models": null
   }
