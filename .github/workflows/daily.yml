@@ -1,8 +1,11 @@
 name: TubePilot AI Daily Automation
 
 on:
-  schedule:
-    - cron: '0 4 * * *'
+  # PAUSED 14 Dec 2026: daily schedule off until the YouTube refresh
+  # token is fixed (daily runs failing since 3 Dec). Manual
+  # workflow_dispatch still works. Re-enable by uncommenting below.
+  # schedule:
+  #   - cron: '0 4 * * *'
   workflow_dispatch:
     inputs:
       topic:
